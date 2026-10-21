@@ -1,0 +1,27 @@
+import subprocess
+
+result = subprocess.run(
+        [
+            "osascript",
+            "-e",
+            'tell application "Safari" to get URL of every tab of every window'
+        ],
+        
+        capture_output=True,
+        text=True
+)
+
+result.stdout = result.stdout.split(",")
+
+google_home_found = False # I still don't understand the reasoning behind this part, how does this let code know we are just looking at google type pages?
+
+for URL in result.stdout:
+
+    if URL.strip().startswith("https://www.google.com/?") or URL.strip().startswith("https://www.google.com") and not URL.strip().startswith("https:www.google.com/search"):
+        google_home_found = True
+
+if google_home_found:
+    print("A Google Homepage is already open")
+
+else:
+    subprocess.run(["open", "-u", "https://www.google.com"])
