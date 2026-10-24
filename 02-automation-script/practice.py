@@ -9,9 +9,9 @@ for STR in name:
 
 import os
 
-name = os.listdir("/Users/alexandria/Desktop")
+name = os.listdir("/Users/alexandria/Desktop/test-desktop")
 
 for STR in name:
     if STR.strip().startswith("Screenshot") and STR.strip().endswith(".png") and (STR.strip().__contains__("AM.") or STR.strip().__contains__("PM.")):
 
-        print (STR)
+        print (name)
