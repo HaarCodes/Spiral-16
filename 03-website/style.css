@@ -8,14 +8,13 @@ img {
 
 
 .home-base-card {
-    border: 40px solid orange;
     position: relative;
 }
 
 .mountain-sticker {
     position: absolute;
     top: 11%;
-    left: 62%;
+    left: 63.5%;
 }
 
 .forest-sticker {
@@ -26,12 +25,21 @@ img {
 
 .house-sticker {
     position: absolute;
-    top: 33%;
-    left: 80%;
+    top:32%;
+    left: 81%;
 }
 
 .river-sticker {
     position: absolute;
-    top: 50%;
-    left: 10%;
+    top: 49%;
+    left: 7%;
+}
+
+.home-base-card a {
+    color:white;
+    background-color:black;
+    padding:8px;
+    text-decoration:none;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1vw;
 }
