@@ -12,8 +12,26 @@ img {
     position: relative;
 }
 
-.home-base-sticker {
-    postion: absolute;
-    top: 10%;
+.mountain-sticker {
+    position: absolute;
+    top: 11%;
+    left: 62%;
+}
+
+.forest-sticker {
+    position: absolute;
+    top: 35%;
+    left: 36%;
+}
+
+.house-sticker {
+    position: absolute;
+    top: 33%;
     left: 80%;
+}
+
+.river-sticker {
+    position: absolute;
+    top: 50%;
+    left: 10%;
 }
