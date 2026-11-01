@@ -5,3 +5,15 @@ h1 {
 img {
     width: 100%;
 }
+
+
+.home-base-card {
+    border: 40px solid orange;
+    position: relative;
+}
+
+.home-base-sticker {
+    postion: absolute;
+    top: 10%;
+    left: 80%;
+}
