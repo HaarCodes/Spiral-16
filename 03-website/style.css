@@ -43,3 +43,79 @@ img {
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 1vw;
 }
+
+.river-base-card {
+    position: relative;
+}
+
+.river-back-to-start {
+    position: absolute;
+    top: 88%;
+    left: 85%;
+}
+
+.river-base-card a {
+    color:white;
+    background-color:black;
+    padding:20px;
+    text-decoration:none;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1vw;
+}
+
+.forest-base-card {
+    position: relative;
+}
+
+.forest-back-to-start {
+    position: absolute;
+    top: 88%;
+    left: 85%;
+}
+
+.forest-base-card a {
+    color:white;
+    background-color:black;
+    padding:20px;
+    text-decoration:none;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1vw;
+}
+
+.mountain-base-card {
+    position: relative;
+}
+
+.mountain-back-to-start {
+    position: absolute;
+    top: 88%;
+    left: 85%;
+}
+
+.mountain-base-card a {
+    color:white;
+    background-color:black;
+    padding:20px;
+    text-decoration:none;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1vw;
+}
+
+.house-base-card {
+    position: relative;
+}
+
+.house-back-to-start {
+    position: absolute;
+    top: 88%;
+    left: 85%;
+}
+
+.house-base-card a {
+    color:white;
+    background-color:black;
+    padding:20px;
+    text-decoration:none;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1vw;
+}
