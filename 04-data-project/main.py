@@ -19,13 +19,32 @@ for steps in range(20):
 
     top_probs, top_ids = torch.topk(next_token_probs, 5)
 
+    print()
+    print("---------------------")
+    print(f"Round {steps + 1}")
+    print()
+    print("Probability   Prediction     Text with prediction")
+    print()
+
+    current_text = tokenizer.decode(input_ids)
+    current_text = current_text.replace("\n", "[newline]")
 
     for token_id, token_prob in zip(top_ids, top_probs):
 
         token_text = tokenizer.decode(token_id)
 
-        print (f"{token_prob:0%} {token_text}")
+        token_text = token_text.replace("\n", "[newline]")
+
+        print (f"{token_prob:<14.2%}{token_text:<15}{current_text + token_text}")
 
     input_ids.append(top_ids[0].item())
 
+    print() 
+    kept = tokenizer.decode(input_ids)
+    kept = kept.replace("\n", "[newline]")
+    print(f"Kept: {kept}")
+
+print()
+print("---------------------------------------------")
+print()
 print(tokenizer.decode(input_ids))
