@@ -13,4 +13,13 @@ outputs = model(input_tensor)
 
 next_token_logits = outputs.logits[0, -1]
 
-print(next_token_logits.shape)
+next_token_probs = torch.softmax(next_token_logits, dim=0)
+
+top_probs, top_ids = torch.topk(next_token_probs, 5)
+
+
+for token_id, token_prob in zip(top_ids, top_probs):
+
+    token_text = tokenizer.decode(token_id)
+
+    print (f"{token_prob:0%} {token_text}")
