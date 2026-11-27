@@ -1,3 +1,5 @@
+# Shows you sample example of turning words into tokens
+
 from transformers import AutoTokenizer
 
 gpt2 = AutoTokenizer.from_pretrained("gpt2")
