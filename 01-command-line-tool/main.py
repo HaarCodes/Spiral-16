@@ -41,7 +41,7 @@ if command == "Launch 000":
 
     result.stdout = result.stdout.split(",")
 
-    google_home_found = False # I still don't understand the reasoning behind this part, how does this let code know we are just looking at google type pages?
+    google_home_found = False 
 
     for URL in result.stdout:
 
